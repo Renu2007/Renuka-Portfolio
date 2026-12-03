@@ -1,11 +1,26 @@
-<div align="center">
+# Renuka M. — Personal Portfolio
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Personal portfolio website for Renuka M., second-year B.Tech Computer Science and Engineering (AIML) student at REVA University, Bengaluru.
 
-  <h1>Built with AI Studio</h2>
+## Updating Placeholders
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+All personal details, project entries, resume settings, and contact placeholders are centralized in `src/data/portfolio.ts`:
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+- **Resume PDF**: Place your resume PDF in `public/resume.pdf` and set `resume.resumePdfUrl` to `'/resume.pdf'` in `src/data/portfolio.ts`.
+- **Contact Details**: Update the `contact.channels` entries in `src/data/portfolio.ts` with your email address and LinkedIn profile URL.
+- **Education & Projects**: Add coursework, graduation year, or new projects directly inside `src/data/portfolio.ts`.
 
-</div>
+## Local Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Production Build & Deployment
+
+```bash
+npm run build
+```
+
+Includes `vercel.json` for zero-configuration deployment on Vercel from GitHub.
